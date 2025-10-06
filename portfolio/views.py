@@ -9,6 +9,7 @@ def home(request):
 
 
 def projects(request):
+    
     projects = Project.objects.all()
     return render(request, 'projects.html', {'projects': projects})
 
