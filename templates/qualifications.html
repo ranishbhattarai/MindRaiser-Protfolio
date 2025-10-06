@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Qualifications{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Qualifications</h1>
+<div>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for qualification in qualifications %}
+            <tr>
+                <td>{{ qualification.education }}</td>
+                <td>{{ qualification.institution }}</td>
+                <td>{{ qualification.year }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}
